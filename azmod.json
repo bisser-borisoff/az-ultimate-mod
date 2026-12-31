@@ -1,0 +1,16 @@
+{
+  "azmod": 1,
+  "id": "next-screen",
+  "name": "AZ Ultimate",
+  "version": "0.40.0",
+  "author": "b.sr",
+  "summary": "A new WAVEFORM and BROWSE screen for the XDJ-AZ: smooth waves, a calm look.",
+  "description": "A test version. New WAVEFORM and BROWSE screens drawn on the deck's graphics chip: smooth waveforms on 2 and 4 DECK, deck cards with phrases and vocals, LINK CUE preview, track lists, INFO and the My Tag filter. With two decimals on, the tempo fader lands more easily on a whole BPM: one hook on the tempo function, the same that tempo-range uses. Phrase Pilot changes TRACK SEARCH, SEARCH, SHIFT + pad and pad lights. It calls the deck’s own beat jump, play and hot cue functions. The deck program keeps playing underneath. It stays on when the deck starts again. AlphaTheta’s Cloud Library is not supported: if you rely on it, please keep the standard AlphaTheta screen. A community mod for AZ-MODS by b.sr, not made by AlphaTheta.",
+  "license": "GPL-3.0-only",
+  "source": "https://github.com/bisser-borisoff/az-ultimate-mod",
+  "api": 1,
+  "firmware": ["ep147-9e9454e357389ece"],
+  "hooks": true,
+  "min_core": "1.2.3",
+  "category": "visual"
+}

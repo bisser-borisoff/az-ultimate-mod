@@ -1,0 +1,6 @@
+out/
+dist/
+assets/nextscreen
+deps
+.DS_Store
+__pycache__/
