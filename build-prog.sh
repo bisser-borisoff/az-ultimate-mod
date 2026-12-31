@@ -9,7 +9,7 @@ if [ "${TEST_DAY:-0}" = 1 ]; then OUT=${OUT:-out/test-day/nextscreen}; fi
 if [ "${FILM:-0}" = 1 ]; then OUT=${OUT:-out/film/deck/nextscreen}; fi
 if [ "${STUTTER_TEST:-0}" = 1 ]; then OUT=out/stutter-test/nextscreen; fi
 OUT=${OUT:-assets/nextscreen}
-# WAVE_PHRASES=0 excludes the locally trained weights and inference. The public copy has no weights: there 0 is the default.
+# WAVE_PHRASES=0 excludes the locally trained weights and inference. Without the weights 0 is the default.
 if [ -f prog/astra_weights.h ] && [ -f prog/phrases_wave_weights.h ]; then : "${WAVE_PHRASES:=1}"; else : "${WAVE_PHRASES:=0}"; fi
 case $WAVE_PHRASES in 0|1) ;; *) echo "WAVE_PHRASES must be 0 or 1" >&2; exit 2 ;; esac
 export WAVE_PHRASES

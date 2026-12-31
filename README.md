@@ -55,7 +55,11 @@ To go back, switch AZ Ultimate off in MOD MENU.
 
 ## Streaming tracks
 
-The deck can work out phrases for streaming tracks by itself. The code for that is here, but the trained model data is not in this copy yet, so a build from this source does not show phrases on streaming tracks.
+The deck works out phrases for Beatport, TIDAL and Apple Music tracks by itself, a few seconds after you load one. It looks at the waveform and the beats, nothing else.
+
+It does this with small models that we trained ourselves. They learned from the phrases that rekordbox had made for the tracks in b.sr's own library. The model files (`prog/astra_weights.h` and `prog/phrases_wave_weights.h`) hold only numbers: no tracks, names, sound or rekordbox code. The places are estimates and can be wrong.
+
+To build without them, use `WAVE_PHRASES=0 sh build-prog.sh`.
 
 ## Beta testers
 
